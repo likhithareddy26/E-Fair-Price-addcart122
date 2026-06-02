@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { CartProvider } from "./context/CartContext";
 
 import Login from "./pages/Login";
@@ -22,6 +23,7 @@ function App() {
           <Route path="/success" element={<OrderSuccess />} />
           <Route path="/history" element={<OrderHistory />} />
         </Routes>
+        <SpeedInsights />
       </BrowserRouter>
     </CartProvider>
   );
